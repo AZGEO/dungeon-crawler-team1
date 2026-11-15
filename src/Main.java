@@ -106,7 +106,7 @@ public class Main {
                     current = previous;
                     continue;
                 }
-
+                // Won: mark the room cleared (then offer loot)
                 room.setCleared();
                 offerLoot(player, room, sc);
             }
@@ -162,7 +162,7 @@ public class Main {
             System.out.println("Your bag is full, so you leave the " + loot + " behind.");
         }
     }
-
+    // menu shows slots 1-3 ( array uses 0-2, subtract 1). Entering 0 cancels.
     private static void useItemOutOfBattle(Player player, Scanner sc) {
         player.showInventory();
         System.out.println("Which slot? (0 to cancel)");
