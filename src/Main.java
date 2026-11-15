@@ -1,0 +1,179 @@
+import java.util.Scanner;
+
+// Main game file - consencino
+public class Main {
+
+    // What playGame() returns so showResult() knows hiw the game ended
+    private static final int LOST_GAME = 0;
+    private static final int WON_GAME = 1;
+    private static final int LEFT_GAME = 2;
+
+    private static final int START_GAME = 1;
+    private static final int HOW_TO_PLAY = 2;
+    private static final int QUIT_PROGRAM = 3;
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        boolean playAgain = true;
+    // Keeps showing the title menu until the player quits or says No to play again.
+        do {
+            int menu = titleMenu(sc);
+
+            if (menu == QUIT_PROGRAM) {
+                System.out.println("Goodbye.");
+                return;
+            }
+            if (menu == HOW_TO_PLAY) {
+                showHowToPlay();
+                continue;
+            }
+
+            int res = playGame(sc);
+            showResult(res);
+            playAgain = askPlayAgain(sc);
+        } while (playAgain);
+    }
+    // Flow: title menu -> playGame() -> show result -> play again?
+    private static int titleMenu(Scanner sc) {
+        System.out.println();
+        System.out.println("=== DUNGEON CRAWLER ===");
+        System.out.println("1. Start");
+        System.out.println("2. How to Play");
+        System.out.println("3. Quit");
+        return InputHelper.readInt(sc, 1, 3);
+    }
+
+    private static void showHowToPlay() {
+        System.out.println();
+        System.out.println("HOW TO PLAY");
+        System.out.println("- You start with 40 HP, attack 5, and 3 inventory slots.");
+        System.out.println("- A Potion heals 15 HP. A Whetstone adds 2 attack.");
+        System.out.println("- Owning an item does nothing; you have to use it.");
+        System.out.println("- The boss room is locked until 3 rooms are cleared.");
+        System.out.println("- You cannot run away from the boss.");
+        System.out.println("- If your HP reaches 0, the game is over.");
+    }
+
+    private static void showResult(int result) {
+        System.out.println();
+        if (result == WON_GAME) {
+            System.out.println("*** YOU WIN! The Dungeon Lord is defeated. ***");
+        } else if (result == LOST_GAME) {
+            System.out.println("*** GAME OVER ***");
+        } else {
+            System.out.println("You step out of the dungeon. Your run is over.");
+        }
+    }
+
+    private static boolean askPlayAgain(Scanner sc) {
+        System.out.println("Play again?");
+        System.out.println("1. Yes");
+        System.out.println("2. No");
+
+        if (InputHelper.readInt(sc, 1, 2) == 2) {
+            System.out.println("Thanks for playing.");
+            return false;
+        }
+        return true;
+    }
+
+    private static int playGame(Scanner sc) {
+        System.out.println();
+        System.out.println("What is your name?");
+        Player player = new Player(InputHelper.readText(sc));
+        Room[] rooms = World.createRooms();
+
+        int current = 0;
+        int previous = 0;
+
+        System.out.println("Welcome, " + player.getName() + ".");
+
+        while (true) {
+            Room room = rooms[current];
+
+            System.out.println();
+            System.out.println("--- " + room.getName() + " ---");
+            System.out.println(room.getDescription());
+
+            if (room.getMonster() != null && !room.isCleared()) {
+                boolean canRun = (current != World.BOSS_ROOM);
+                int battleRes = Battle.fight(player, room.getMonster(), canRun, sc);
+
+                if (battleRes == Battle.LOST) {
+                    return LOST_GAME;
+                }
+                if (battleRes == Battle.FLED) {
+                    current = previous;
+                    continue;
+                }
+
+                room.setCleared();
+                offerLoot(player, room, sc);
+            }
+
+            if (current == World.BOSS_ROOM && room.isCleared()) {
+                return WON_GAME;
+            }
+
+            System.out.println();
+            System.out.println("What do you do?");
+            System.out.println("1. Move");
+            System.out.println("2. Use Item");
+            System.out.println("3. View Stats");
+            System.out.println("4. Quit");
+
+            int choice = InputHelper.readInt(sc, 1, 4);
+
+            if (choice == 1) {
+                int chosen = World.chooseExit(rooms, current,
+                        World.countCleared(rooms), sc);
+                if (chosen != current) {
+                    previous = current;
+                    current = chosen;
+                }
+            } else if (choice == 2) {
+                useItemOutOfBattle(player, sc);
+            } else if (choice == 3) {
+                player.showStats();
+            } else {
+                return LEFT_GAME;
+            }
+        }
+    }
+
+    private static void offerLoot(Player player, Room room, Scanner sc) {
+        String loot = room.getLoot();
+        if (loot == null) {
+            return;
+        }
+
+        System.out.println("The room holds a " + loot + ".");
+        System.out.println("1. Take it");
+        System.out.println("2. Leave it");
+
+        if (InputHelper.readInt(sc, 1, 2) == 2) {
+            System.out.println("You leave the " + loot + " behind.");
+            return;
+        }
+
+        if (player.addItem(loot)) {
+            System.out.println("You put the " + loot + " in your bag.");
+        } else {
+            System.out.println("Your bag is full, so you leave the " + loot + " behind.");
+        }
+    }
+
+    private static void useItemOutOfBattle(Player player, Scanner sc) {
+        player.showInventory();
+        System.out.println("Which slot? (0 to cancel)");
+        int slot = InputHelper.readInt(sc, 0, 3);
+
+        if (slot == 0) {
+            return;
+        }
+        if (!player.useItem(slot - 1)) {
+            System.out.println("That slot is empty.");
+        }
+    }
+}
+}
