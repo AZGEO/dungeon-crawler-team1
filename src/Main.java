@@ -1,9 +1,10 @@
 import java.util.Scanner;
 
-// Main game file - consencino
+// part ni eugene ni dawgs chat rag wamo kasabot kay ako pud
+
 public class Main {
 
-    // What playGame() returns so showResult() knows hiw the game ended
+    // ang result na ipakita kung daog or not or nihawa
     private static final int LOST_GAME = 0;
     private static final int WON_GAME = 1;
     private static final int LEFT_GAME = 2;
@@ -15,7 +16,7 @@ public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         boolean playAgain = true;
-    // Keeps showing the title menu until the player quits or says No to play again.
+    // Title menu lang pakita hangtod mag no ang player to play again or mag quit
         do {
             int menu = titleMenu(sc);
 
@@ -33,7 +34,7 @@ public class Main {
             playAgain = askPlayAgain(sc);
         } while (playAgain);
     }
-    // Flow: title menu -> playGame() -> show result -> play again?
+    // ang flow sa game is: title menu to play the game to show result then last play again?
     private static int titleMenu(Scanner sc) {
         System.out.println();
         System.out.println("=== DUNGEON CRAWLER ===");
@@ -42,7 +43,7 @@ public class Main {
         System.out.println("3. Quit");
         return InputHelper.readInt(sc, 1, 3);
     }
-
+// insturctions for the player before the game
     private static void showHowToPlay() {
         System.out.println();
         System.out.println("HOW TO PLAY");
@@ -53,7 +54,7 @@ public class Main {
         System.out.println("- You cannot run away from the boss.");
         System.out.println("- If your HP reaches 0, the game is over.");
     }
-
+ // if pildi or daog siya
     private static void showResult(int result) {
         System.out.println();
         if (result == WON_GAME) {
@@ -106,7 +107,7 @@ public class Main {
                     current = previous;
                     continue;
                 }
-                // Won: mark the room cleared (then offer loot)
+                // kung daog mark ang room as cleared tas hatag loot
                 room.setCleared();
                 offerLoot(player, room, sc);
             }
@@ -114,7 +115,7 @@ public class Main {
             if (current == World.BOSS_ROOM && room.isCleared()) {
                 return WON_GAME;
             }
-
+// diria ang moves one move only
             System.out.println();
             System.out.println("What do you do?");
             System.out.println("1. Move");
@@ -140,7 +141,7 @@ public class Main {
             }
         }
     }
-
+// diria ang loot stuffs like pick up and leave
     private static void offerLoot(Player player, Room room, Scanner sc) {
         String loot = room.getLoot();
         if (loot == null) {
@@ -162,7 +163,7 @@ public class Main {
             System.out.println("Your bag is full, so you leave the " + loot + " behind.");
         }
     }
-    // menu shows slots 1-3 ( array uses 0-2, subtract 1). Entering 0 cancels.
+    // menu pakita slot 1 to 3 ( array kay 0-2). Enter 0 cancels
     private static void useItemOutOfBattle(Player player, Scanner sc) {
         player.showInventory();
         System.out.println("Which slot? (0 to cancel)");
@@ -176,4 +177,4 @@ public class Main {
         }
     }
 }
-}
+
