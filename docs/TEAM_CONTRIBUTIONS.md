@@ -7,7 +7,7 @@ The rubric evaluates whether all members contribute actively, collaborate effect
 
 | Member name | Agreed role / responsibility | Contact or communication method (optional) |
 |---|---|---|
-| Consencino | Battle.java, Main.java | [in-person/online] |
+| Consencino | Battle.java, Main.java, InputHelper.java, docs/ files | [in-person/online] |
 | Eugene Labra | Player.java | [in-person/online] |
 | Cynthric Lopez | Room.java, World.java | [in-person/online] |
 | Merry Claire Mamalias | Monster.java | [in-person/online] |
@@ -22,7 +22,7 @@ The rubric evaluates whether all members contribute actively, collaborate effect
 | Monster.java | Mamalias | **Pending teammate completion**: getHp, getAttack, takeDamage, isAlive, resetHp still throw TODO errors |
 | Battle.java | Consencino | Complete; checked against a stand-in Monster, needs a full playtest after Monster is done |
 | Main.java | Consencino | Complete |
-| InputHelper.java | [Confirm owner] | Complete |
+| InputHelper.java | Consencino | Complete |
 
 ## Contribution log
 
@@ -30,8 +30,8 @@ Members are credited by file owner. Several files were uploaded to GitHub by one
 
 | Date | Member | Task completed | Evidence / file affected | Status |
 |---|---|---|---|---|
-| 2026-11-05 | [Confirm] | Wrote program design; removed Gold feature | docs/PROGRAM_DESIGN.md (472c66c) | Complete |
-| 2026-11-06 | [Confirm] | Created InputHelper with validated readInt / readText | src/InputHelper.java (7b4d6d4, 6f429df) | Complete |
+| 2026-11-05 | Consencino | Wrote program design; removed Gold feature | docs/PROGRAM_DESIGN.md (472c66c) | Complete |
+| 2026-11-06 | Consencino | Created InputHelper with validated readInt / readText | src/InputHelper.java (7b4d6d4, 6f429df) | Complete |
 | 2026-11-10 | [Confirm] | Added skeleton files with TODO guides for Parts 1-3 | src/*.java (b20ceed) | Complete |
 | 2026-11-10 | Eugene Labra | Player stats, inventory, useItem, showStats | src/Player.java (4445ddc, 86708ca) | Complete |
 | 2026-11-15 | Consencino | Main title menu, game loop, loot, play again | src/Main.java (0825cba, 26260d0) | Complete |
