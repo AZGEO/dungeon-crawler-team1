@@ -9,6 +9,11 @@ public class Main {
     private static final int WON_GAME = 1;
     private static final int LEFT_GAME = 2;
 
+    // Battle.fight return codes (Section 7: 0 = won, 1 = fled, 2 = lost)
+    private static final int BATTLE_WON = 0;
+    private static final int BATTLE_FLED = 1;
+    private static final int BATTLE_LOST = 2;
+
     private static final int START_GAME = 1;
     private static final int HOW_TO_PLAY = 2;
     private static final int QUIT_PROGRAM = 3;
@@ -100,13 +105,14 @@ public class Main {
                 boolean canRun = (current != World.BOSS_ROOM);
                 int battleRes = Battle.fight(player, room.getMonster(), canRun, sc);
 
-                if (battleRes == Battle.LOST) {
+                if (battleRes == BATTLE_LOST) {
                     return LOST_GAME;
                 }
-                if (battleRes == Battle.FLED) {
+                if (battleRes == BATTLE_FLED) {
                     current = previous;
                     continue;
                 }
+                // battleRes == BATTLE_WON
                 // kung daog mark ang room as cleared tas hatag loot
                 room.setCleared();
                 offerLoot(player, room, sc);
