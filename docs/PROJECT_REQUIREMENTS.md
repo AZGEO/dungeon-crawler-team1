@@ -61,3 +61,7 @@ Aim for the exemplary standard: a complete, reliable application; organized and 
 
 ## 6. Scope control
 Do not add features merely to make the project larger. Prioritize a working, tested program that clearly demonstrates every required Java concept. Record any agreed changes to the project scope here.
+
+| Date | Change | Reason | Effect on the program |
+|---|---|---|---|
+| Nov 5, 2026 | Removed the Gold feature | Gold had no gameplay use | Removed the Player gold stat, `addGold`, `getGold`, the Monster gold reward, the `GOLD` array, and gold in View Stats. Recorded in the PROGRAM_DESIGN.md change log. The code has no gold logic left; it appears only in comments in Player.java and Monster.java saying it was removed. |
