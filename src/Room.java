@@ -1,30 +1,15 @@
-/**
- * PART 2 - Room.java (kauban sa World.java)
- * Owner: [lopez]
- *
- * Trabaho sa class nani: store ang info sa isa ka room: pangalan,
- * description, mga magawasan na room (exits), monster, loot, or kung cleared na.
- * Walay menu o e input diria, data lang jud sa room (check ang PROGRAM_DESIGN.md na file para makita nimo ang gamiton)
- *
- * Gamita ang "starter" as guide. Ang mga "TODO" kay ikaw ang magbuhat.
- * Ataw ra baguha ang pangalan sa mga methoddd
- * Tanggali rani ang guide comments ug butang ang sarili nga short comments about sa code
- bago mag commit ug change
- *
- * NOTE: Need ani na file ang Monster class (Part 3). Habang wala pato,
- * magre-red ang "Monster" sa IntelliJ. Normal rana hulata ra ang push sa imong kauban. 
- as long as ma save lang ni and ako ra bahala mag adjust
- */
+/** Mag-store sa info ug status sa usa ka room sa world. */
 public class Room {
 
+    // Room details ug indexes sa mga rooms.
     private String name;
     private String description;
-    private int[] exits;        // mga numero sa room puwede sudlan sa player
-    private Monster monster;    // null if no monster
-    private String loot;        // null if no loot
-    private boolean cleared;    // false pani sa start sa room
+    private int[] exits;
+    private Monster monster;
+    private String loot;
+    private boolean cleared;
 
-    // STARTER: constructor. Kani ang tawagon na World.createRooms()
+    // Ang new room magsugod nga wala pa ma-clear.
     public Room(String name, String description, int[] exits,
                 Monster monster, String loot) {
         this.name = name;
@@ -35,50 +20,44 @@ public class Room {
         this.cleared = false;
     }
 
-    // STARTER: example ng getter
+    // I-return ang room name para ma-display sa exit menu.
     public String getName() {
+
         return name;
     }
-// btw TODO kay simply mga method na wala pa nabuhat. 
-    // Ang "throw new UnsupportedOperationException(...)" kay ginabutang nako
-// *aron mo-error ang program kung gamiton na ang method nga wala pa nahuman.
-// * Ang error mo-ingon unsa nga method ang kulang.
-//UNSAON NI PAGHUMAN:
-// * 1. Basaha ang hint sa taas sa method
-// * 2. idelete ang throw nga linya
-// * 3. Isulat ang imong kaugalingong code
-// * 4. idelete pud ang TODO nga comment kung humana 
- // * Kung naay TODO nga nahabilin sa katapusan, dili mo-gana ang program
-// Pangitaa ang "TODO" na nabilin (Ctrl+Shift+F sa IntelliJ if mag search)
-   
-    
-    // TODO: ibalik ang description
+
+    // I-return ang description sa room para makita sa player.
     public String getDescription() {
-        throw new UnsupportedOperationException("TODO: Room.getDescription");
+        return description;
     }
 
-    // TODO: ibalik ang exits array.
+    // I-return ang indexes sa rooms nga pwde adtoan sa player.
     public int[] getExits() {
-        throw new UnsupportedOperationException("TODO: Room.getExits");
+
+        return exits;
     }
 
-    // TODO: ibalik ang monster. Null kung walay monster. Okay rana
+    // I-return ang monster; null kung walay monster sa room.
     public Monster getMonster() {
-        throw new UnsupportedOperationException("TODO: Room.getMonster");
+
+        return monster;
     }
 
-    // TODO: ibalik ang loot. Null kung walay loot.
+    // I-return ang loot; null kung walay loot sa room.
     public String getLoot() {
-        throw new UnsupportedOperationException("TODO: Room.getLoot");
+
+        return loot;
     }
 
-    // TODO: ibalik ang cleared (true o false).
+    // I-check kung cleared na ba ang room.
     public boolean isCleared() {
-        throw new UnsupportedOperationException("TODO: Room.isCleared");
+
+        return cleared;
     }
 
-    // TODO: himoon true ang cleared.
+    // I-set nga cleared na ang room.
     public void setCleared() {
-        throw new UnsupportedOperationException("TODO: Room.setCleared");
+
+        cleared = true;
     }
 }
