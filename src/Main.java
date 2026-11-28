@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-// part ni eugene ni dawgs chat rag wamo kasabot kay ako pud
+
 
 public class Main {
 
