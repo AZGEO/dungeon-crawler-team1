@@ -29,13 +29,27 @@ The completed application should:
 The exact features depend on the concept selected by the group and must be documented here once decided.
 
 ## 4. Project definition — complete as a group
-- **Project title:** [To be decided]
+- **Project title:** Dungeon Crawler (the title shown on the in-game title menu; a final title and story theme are still a group decision, PROGRAM_DESIGN.md Section 11)
 - **Project category:** Game (console dungeon crawler)
-- **Problem or user need addressed:** [To be completed]
-- **Target users:** [To be completed]
-- **Main objective:** [To be completed]
-- **Feature list:** [To be agreed upon by the group]
-- **User instructions:** [Write after the program flow is finalized]
+- **Problem or user need addressed:** A short, replayable game that runs in any Java console, with no graphics or extra setup. The player makes simple choices through numbered menus that reject bad input, so a full run takes a few minutes and is hard to break by mistyping.
+- **Target users:** Classmates, the instructor, and casual players who want a quick turn-based game and are comfortable typing menu numbers in a console. No gaming or programming knowledge is needed.
+- **Main objective:** Explore a 6-room dungeon, clear at least 3 monster rooms to unlock the Boss Chamber, and defeat the Dungeon Lord before HP reaches 0. The game also demonstrates input/output, data types, repetition, selection statements, and arrays.
+- **Feature list:**
+  1. Title menu: Start, How to Play, Quit.
+  2. Player name entry; the player starts with 40 HP, attack 5, and 3 empty inventory slots.
+  3. 6-room map (Entrance Hall, Armory, Crypt, Library, Cellar, Boss Chamber); the player picks which connected room to enter next.
+  4. Turn-based battles with 1. Attack, 2. Use Item, 3. Run. Player damage is attack plus a random 0 to 2.
+  5. Four monsters (Goblin, Skeleton, Bat, Ghoul) and the boss, the Dungeon Lord.
+  6. Running returns the player to the previous room and fully heals the monster. The boss cannot be escaped.
+  7. Loot after winning a fight: Potion (heals 15 HP) and Whetstone (+2 attack). The player can take or leave it, and a full bag is handled.
+  8. 3-slot inventory usable in or out of battle. Picking an empty slot costs no turn.
+  9. Boss Chamber stays locked until 3 rooms are cleared.
+  10. Cleared rooms stay cleared and do not start another battle.
+  11. Action menu: Move, Use Item, View Stats, Quit.
+  12. Win screen when the boss is defeated; Game Over screen when HP reaches 0.
+  13. Play again, which rebuilds the player and the rooms from scratch.
+  14. Every menu rejects letters, symbols, blank lines, and out-of-range numbers, and asks again.
+- **User instructions:** [To be finalized after Monster.java is merged and a full playtest is done]
 
 ## 5. Quality expectations
 The rubric assesses:
