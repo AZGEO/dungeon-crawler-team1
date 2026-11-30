@@ -27,56 +27,102 @@
 // Pangitaa ang "TODO" na nabilin (Ctrl+Shift+F sa IntelliJ if mag search)
 public class Monster {
 
-    // Parallel arrays: pare-pareho ang index. Index 0 = Goblin, 1 = Skeleton,
-    // 2 = Bat, 3 = Ghoul, 4 = Dungeon Lord (boss).
-    // Placeholder pa ang numbers, puwede i-tune habang nagtetest.
+    //monster types
     private static final String[] NAMES = {
         "Goblin", "Skeleton", "Bat", "Ghoul", "Dungeon Lord"
     };
+
+    //monster status
     private static final int[] HP = {12, 15, 10, 20, 35};
     private static final int[] ATTACK = {3, 4, 5, 5, 6};
 
     private String name;
     private int hp;
-    private int maxHp;     // para sa resetHp() kapag ang player kay mag choose na muhawa
+    private int maxHp;
     private int attack;
 
-    // STARTER: constructor. Ginakuha ang stats sa array gamit ang type.
     public Monster(int type) {
+        if (type < 0 || type >= NAMES.length) {
+            throw new IllegalArgumentException("Invalid monster type!");
+        }
+
         this.name = NAMES[type];
         this.maxHp = HP[type];
         this.hp = maxHp;
         this.attack = ATTACK[type];
     }
 
-    // STARTER: halimbawa ng getter.
     public String getName() {
         return name;
     }
 
-    // TODO: ibalik ang current HP.
     public int getHp() {
-        throw new UnsupportedOperationException("TODO: Monster.getHp");
+        return hp;
     }
 
-    // TODO: ibalik ang attack value.
+    public int getMaxHp() {
+        return maxHp;
+    }
+
     public int getAttack() {
-        throw new UnsupportedOperationException("TODO: Monster.getAttack");
+        return attack;
     }
 
-    // TODO: ibawas ang amount sa HP pero DILI mubaba sa 0. lain sad negative ang hp
-    // btw: awa kung giunsa gihimo ang Player.takeDamage.
     public void takeDamage(int amount) {
-        throw new UnsupportedOperationException("TODO: Monster.takeDamage");
+        if (amount < 0) {
+            return;
+        }
+
+        hp -= amount;
+
+        if (hp < 0) {
+            hp = 0;
+        }
     }
 
-    // TODO: true kung HP is above sa 0.
+    
+    public void heal(int amount) {
+        if (amount < 0 || !isAlive()) {
+            return;
+        }
+
+        hp += amount;
+
+        if (hp > maxHp) {
+            hp = maxHp;
+        }
+    }
+
     public boolean isAlive() {
-        throw new UnsupportedOperationException("TODO: Monster.isAlive");
+        return hp > 0;
     }
 
-    // TODO: ibalik ang HP sa maxHp. Gamiton if the player chooses na muhawa sa monster
+    public boolean isDefeated() {
+        return hp == 0;
+    }
+
     public void resetHp() {
-        throw new UnsupportedOperationException("TODO: Monster.resetHp");
+        hp = maxHp;
+    }
+
+    //Monster status in encounter
+    public void displayInfo() {
+        System.out.println("========================");
+        System.out.println("Monster: " + name);
+        System.out.println("HP: " + hp + "/" + maxHp);
+        System.out.println("Attack: " + attack);
+        System.out.println("Status: " + (isAlive() ? "Alive" : "Defeated"));
+        System.out.println("========================");
+    }
+
+    //monster attacks the player
+    public void attackPlayer(Player player) {
+        if (isAlive()) {
+            player.takeDamage(attack);
+            System.out.println(name + " attacks the player!");
+            System.out.println("Damage dealt: " + attack);
+        } else {
+            System.out.println(name + " is already defeated!");
+        }
     }
 }
