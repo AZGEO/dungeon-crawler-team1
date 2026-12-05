@@ -7,10 +7,10 @@ The rubric evaluates whether all members contribute actively, collaborate effect
 
 | Member name | Agreed role / responsibility | Contact or communication method (optional) |
 |---|---|---|
-| Geoff Consencino | Battle.java, Main.java, InputHelper.java, docs/ files | [in-person/online] |
-| Eugene Jay Labra | Player.java | [in-person/online] |
-| Cynthric Lopez | Room.java, World.java | [in-person/online] |
-| Merry Claire Mamalias | Monster.java | [in-person/online] |
+| Geoff Consencino | Battle.java, Main.java, InputHelper.java, docs/ files | Online (Messenger group chat & GitHub) |
+| Eugene Jay Labra | Player.java | Online (Messenger group chat & GitHub) |
+| Cynthric Lopez | Room.java, World.java | Online (Messenger group chat & GitHub) |
+| Merry Claire Mamalias | Monster.java | Online (Messenger group chat & GitHub) |
 
 ## Class status
 
@@ -32,10 +32,10 @@ Members are credited by file owner. Several files were uploaded to GitHub by one
 |---|---|---|---|---|
 | 2026-11-05 | Consencino | Wrote program design; removed Gold feature | docs/PROGRAM_DESIGN.md (472c66c) | Complete |
 | 2026-11-06 | Consencino | Created InputHelper with validated readInt / readText | src/InputHelper.java (7b4d6d4, 6f429df) | Complete |
-| 2026-11-10 | [Confirm] | Added skeleton files with TODO guides for Parts 1-3 | src/*.java (b20ceed) | Complete |
-| 2026-11-10 | Eugene Labra | Player stats, inventory, useItem, showStats | src/Player.java (4445ddc, 86708ca) | Complete |
+| 2026-11-10 | Geoff Consencino (GitHub account Azriel) | Added skeleton files with TODO guides for Parts 1-3 | src/*.java (b20ceed) | Complete |
+| 2026-11-10 | Eugene Jay Labra | Player stats, inventory, useItem, showStats | src/Player.java (4445ddc, 86708ca) | Complete |
 | 2026-11-15 | Consencino | Main title menu, game loop, loot, play again | src/Main.java (0825cba, 26260d0) | Complete |
-| 2026-11-26 | [Confirm] | Main.java comments and review | src/Main.java (96b258d) | Complete |
+| 2026-11-26 | Eugene Jay Labra (GitHub account e1jIn) | Main.java comments and review | src/Main.java (96b258d) | Complete |
 | 2026-11-28 | Consencino | Matched Main's battle result codes to Section 7 | src/Main.java (f0339ad) | Complete |
 | 2026-11-28 | Cynthric Lopez | Built all 6 rooms, countCleared, chooseExit with boss lock | src/Room.java, src/World.java (bd21bdb) | Complete |
 | 2026-11-28 | Consencino | Implemented Battle.fight (attack, use item, run, boss no-run) | src/Battle.java (54ef0ac) | Complete |
@@ -46,7 +46,9 @@ Members are credited by file owner. Several files were uploaded to GitHub by one
 
 | Date | Members present | Topics discussed | Decisions / next steps |
 |---|---|---|---|
-| [Date] | [Names] | [Topics] | [Agreed actions] |
+| Early Nov 2026 (first project commits on 2026-11-03) | Geoff Consencino, Eugene Jay Labra, Cynthric Lopez, Merry Claire Mamalias | Project planning: game idea, features, class design, work split | Build a console dungeon crawler; split the code into Parts 1-4 (Player; Room and World; Monster and Battle; Main and InputHelper) |
+| 2026-11-05 | Geoff Consencino, Eugene Jay Labra, Cynthric Lopez, Merry Claire Mamalias | Gold feature | Remove Gold, since it had no gameplay use; recorded in PROGRAM_DESIGN.md and PROJECT_REQUIREMENTS.md |
+| 2026-12-05 | Geoff Consencino, Eugene Jay Labra, Cynthric Lopez, Merry Claire Mamalias | Final integration and testing | Merge Monster.java, run TC-01 to TC-10, add About / Credits, collect screenshots and PDFs, package the ZIP |
 
 ## Collaboration checklist
 - [ ] Responsibilities are discussed and understood by all members.

@@ -28,7 +28,7 @@ The completed application should:
 The exact features depend on the concept selected by the group and must be documented here once decided.
 
 ## 4. Project definition — complete as a group
-- **Project title:** Dungeon Crawler (the title shown on the in-game title menu; a final title and story theme are still a group decision, PROGRAM_DESIGN.md Section 11)
+- **Project title:** Dungeon Crawler (final title agreed by the group; it is the title shown on the in-game title menu)
 - **Project category:** Game (console dungeon crawler)
 - **Problem or user need addressed:** A short, replayable game that runs in any Java console, with no graphics or extra setup. The player makes simple choices through numbered menus that reject bad input, so a full run takes a few minutes and is hard to break by mistyping.
 - **Target users:** Classmates, the instructor, and casual players who want a quick turn-based game and are comfortable typing menu numbers in a console. No gaming or programming knowledge is needed.
