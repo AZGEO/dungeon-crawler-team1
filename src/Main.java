@@ -70,7 +70,7 @@ public class Main {
         System.out.println();
         System.out.println("ABOUT / CREDITS");
         System.out.println("Dungeon Crawler is a console turn-based dungeon game.");
-        System.out.println("IC-111 Programming Paradigms Final Project");
+        System.out.println("IC-111 Programming Paradigm Final Project");
         System.out.println("Submitted to Professor Hermoso Tupas Jr.");
         System.out.println();
         System.out.println("Team 1:");
