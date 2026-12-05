@@ -142,8 +142,3 @@ Conventions that prevent mismatches:
 | Repetition | Main game loop, battle loop, input validation loops, for loops listing exits and inventory, play-again loop |
 | Selection | switch for menus and item effects, if/else for battle results, the boss lock, and input checks |
 | Arrays | Inventory String[], Room[] rooms, int[] exits, monster stats arrays |
-
-## 11. Decisions sa group
-
-1. Assign an owner to each of the 4 parts.
-2. Choose a story theme and a game title.
