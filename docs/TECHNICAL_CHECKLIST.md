@@ -25,8 +25,8 @@ Possible Java tools: `Scanner`, `System.out.print()`, and `System.out.println()`
 - [x] At least one appropriate loop is used.
 - [x] Repetition has a clear stopping condition.
 - [x] The user can repeat relevant interactions if the project requires it.
-- [ ] Loops do not run indefinitely by mistake. *(Waits on a full playtest after Monster.java is done.)*
-- [ ] Loop boundaries are tested. *(The battle loop was only checked with a stand-in Monster.)*
+- [x] Loops do not run indefinitely by mistake. *(Full playtest passed on 2026-12-05: every battle, menu, and Play again loop ended as expected.)*
+- [x] Loop boundaries are tested. *(Full playtest on 2026-12-05 with the real Monster.java: battles end on a win, a loss at exactly 0 HP, a loss where damage exceeds HP, and Run.)*
 
 Possible Java tools: `for`, `while`, and `do-while`.
 
@@ -46,12 +46,12 @@ Possible Java tools: `if`, `else if`, `else`, and `switch`.
 - [x] Empty or unused positions are handled appropriately, if applicable.
 
 ## 6. Final code review
-- [x] Source code compiles without errors. *(2026-11-28: all 7 files compile with `javac -Xlint:all` on JDK 21, no warnings. Battles crash at runtime until Monster.java is done.)*
+- [x] Source code compiles without errors. *(2026-12-05: all 7 files compile with `javac -Xlint:all` on JDK 21, no warnings, and battles run without errors.)*
 - [x] Class and variable names are understandable.
 - [ ] Indentation and formatting are consistent. *(Team review pending.)*
 - [ ] Repeated code is reduced where practical. *(Team review pending.)*
 - [ ] Comments explain non-obvious logic rather than every line. *(Team review pending.)*
-- [ ] No unfinished sections, accidental debug output, or obsolete code remain. *(Not yet: Monster.java has 5 TODO methods, and the TODO guide comments in the Room, World, and Monster headers still need cleanup.)*
+- [x] No unfinished sections, accidental debug output, or obsolete code remain. *(2026-12-05: no TODOs remain in src/; Monster.java is complete and its TODO guide comments were removed.)*
 
 ## Evidence notes
 Record where each required concept appears in the source code:

@@ -4,16 +4,16 @@
 Test the completed Java program before submission. The instructor's instructions require screenshots of test cases, collected into one PDF or included in the ZIP folder.
 
 ## General testing checklist
-- [ ] Program launches successfully.
-- [ ] Main screen or starting interaction appears correctly.
-- [ ] Each implemented feature is tested.
-- [ ] Expected user inputs produce expected results.
-- [ ] Invalid inputs are handled appropriately.
-- [ ] Each important selection/decision path is tested.
-- [ ] Repetition and exit behavior are tested.
-- [ ] Array-related behavior is tested.
-- [ ] Program can complete a normal run without crashing.
-- [ ] Program can be restarted and tested again.
+- [x] Program launches successfully.
+- [x] Main screen or starting interaction appears correctly.
+- [x] Each implemented feature is tested.
+- [x] Expected user inputs produce expected results.
+- [x] Invalid inputs are handled appropriately.
+- [x] Each important selection/decision path is tested.
+- [x] Repetition and exit behavior are tested.
+- [x] Array-related behavior is tested.
+- [x] Program can complete a normal run without crashing.
+- [x] Program can be restarted and tested again.
 
 ## Test-case template
 
@@ -65,7 +65,7 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 
 | Preconditions | Player holds a Potion; Monster.java finished |
 | Test input / action | Use a Potion at 35/40 HP; then lose a battle |
 | Expected result | HP shows 40/40 after the Potion; HP shows 0 at Game Over, never negative |
-| Actual result | Potion used at 37/40 printed `used a Potion and healed 15 HP! (HP: 40/40)`; View Stats showed `HP: 40/40`. Boss fight entered at 8 HP: at 2/40 the Dungeon Lord hit for 6, then printed `You were defeated by the Dungeon Lord.`, `Final HP: 0/40`, `*** GAME OVER ***` (damage exceeded remaining HP, HP clamped to 0) |
+| Actual result | Potion used at 37/40 printed `Dunong used a Potion and healed 15 HP! (HP: 40/40)` (tc4.jpg). In the boss battle at 3/40 HP the Dungeon Lord hit for 6, then the game printed `You were defeated by the Dungeon Lord.` and `Final HP: 0/40`: damage exceeded the HP left and HP stopped at 0 (tc4-gameover.png) |
 | Status | Pass |
 | Screenshot filename | `screenshots/09-test-cases/tc4.jpg` (Potion cap), `screenshots/09-test-cases/tc4-gameover.png` (Final HP: 0/40) |
 
@@ -77,7 +77,7 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 
 | Preconditions | 3 items already held; Monster.java finished |
 | Test input / action | Clear a fourth room and choose `1. Take it` |
 | Expected result | Prints `Your bag is full, so you leave the ... behind.`; inventory unchanged |
-| Actual result | Holding Potion, Potion, Whetstone, cleared the Cellar and chose `1`: printed `Your bag is full, so you leave the Potion behind.`; View Stats still showed `1. Potion`, `2. Potion`, `3. Whetstone` |
+| Actual result | Holding Potion, Potion, Potion, won a room and chose `1. Take it` for the Whetstone: printed `Your bag is full, so you leave the Whetstone behind.`; Use Item still listed `1. Potion`, `2. Potion`, `3. Potion` (tc5.jpg) |
 | Status | Pass |
 | Screenshot filename | `screenshots/09-test-cases/tc5.jpg` |
 
@@ -156,7 +156,7 @@ Choose cases that match the features actually implemented. Do not claim a featur
 
 | ID | Problem observed | Steps to reproduce | Fix / action taken | Retest result |
 |---|---|---|---|---|
-| BUG-01 | [Complete] | [Complete] | [Complete] | [Pass / Fail] |
+| - | None observed during final playtest | - | - | - |
 
 ## Test summary
 - Total test cases: 10

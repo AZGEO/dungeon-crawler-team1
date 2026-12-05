@@ -51,10 +51,10 @@ All files go in one folder (src) with no package statements. Each member edits o
 //PARTS: Diri atoa mga parts na e code. Wala pa final na work split 
 | Part | Files (storage sa mga class) | Contents | Owner |
 |---|---|---|---|
-| 1 | Player.java | Stats, inventory array, using items | [Member] |
-| 2 | Room.java, World.java | Room data, map, exit menu, unlock check | [Member] |
-| 3 | Monster.java, Battle.java | Monster stats arrays, battle loop | [Member] |
-| 4 | Main.java, InputHelper.java | Title menu, main loop, validated input, play again | [Member] |
+| 1 | Player.java | Stats, inventory array, using items | Eugene Jay Labra |
+| 2 | Room.java, World.java | Room data, map, exit menu, unlock check | Cynthric Lopez |
+| 3 | Monster.java, Battle.java | Monster stats arrays, battle loop | Merry Claire Mamalias (Monster.java) & Geoffrey Consencino (Battle.java) |
+| 4 | Main.java, InputHelper.java | Title menu, main loop, validated input, play again | Geoffrey Consencino |
 
 Every member also writes test cases for their own part and must be able to explain the whole game.
 
