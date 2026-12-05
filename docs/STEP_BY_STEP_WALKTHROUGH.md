@@ -1,6 +1,6 @@
 # Step-by-Step Walkthrough
 
-Dungeon Crawler, Team 1, IC-111 Programming Paradigms Final Project.
+Dungeon Crawler, Team 1, IC-111 Programming Paradigm Final Project.
 This guide follows the 11 demonstration steps in docs/SCREENSHOT_GUIDE.md, in order. The same content is in `screenshots/Team1_StepByStep_Walkthrough.pdf`. Test-case screenshots with captions are in `screenshots/Team1_TestCases.pdf`.
 
 ## Step 01: Project files
@@ -118,12 +118,11 @@ This guide follows the 11 demonstration steps in docs/SCREENSHOT_GUIDE.md, in or
 
 ## Step 11: Final successful run and exit
 
-*Screenshot not captured yet.*
+![Step 11: Final successful run and exit](<../screenshots/11-final-run.png>)
 
 **What to do:**
 
-1. At Play again? choose 2. No.
-2. The game prints 'Thanks for playing.' and the program ends with no error.
+1. After the win, at Play again? type 2 (No) and press Enter.
 
-**What the screen shows:** No screenshot of this step has been captured yet. Capture the console after choosing 2. No, showing 'Thanks for playing.' and the process finishing with exit code 0, and save it as screenshots/11-final-run.jpg.
+**What the screen shows:** The final hit defeats the Dungeon Lord and the win banner shows. Choosing 2. No at Play again? prints 'Thanks for playing.' and the program ends with no error.
 
