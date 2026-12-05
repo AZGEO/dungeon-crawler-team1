@@ -40,8 +40,8 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 
 | Purpose | Blank lines and out-of-range numbers are rejected |
 | Preconditions | Title menu is showing |
 | Test input / action | Enter a blank line, then `9`, then `0`, then `1` |
-| Expected result | Blank asks for a number; 9 and 0 ask for 1 to 3; `1` starts the game |
-| Actual result | Printed `Please type a number.`, then `Please choose a number from 1 to 3.` twice, then asked for the name |
+| Expected result | Blank asks for a number; 9 and 0 ask for 1 to 4; `1` starts the game |
+| Actual result | Printed `Please type a number.`, then `Please choose a number from 1 to 4.` twice, then asked for the name (re-run 2026-12-05 after About / Credits was added to the title menu) |
 | Status | Pass |
 | Screenshot filename | `06-test-tc02.png` (to capture) |
 

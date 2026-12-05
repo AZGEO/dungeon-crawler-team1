@@ -34,7 +34,7 @@ The exact features depend on the concept selected by the group and must be docum
 - **Target users:** Classmates, the instructor, and casual players who want a quick turn-based game and are comfortable typing menu numbers in a console. No gaming or programming knowledge is needed.
 - **Main objective:** Explore a 6-room dungeon, clear at least 3 monster rooms to unlock the Boss Chamber, and defeat the Dungeon Lord before HP reaches 0. The game also demonstrates input/output, data types, repetition, selection statements, and arrays.
 - **Feature list:**
-  1. Title menu: Start, How to Play, Quit.
+  1. Title menu: Start, How to Play, About / Credits, Quit.
   2. Player name entry; the player starts with 40 HP, attack 5, and 3 empty inventory slots.
   3. 6-room map (Entrance Hall, Armory, Crypt, Library, Cellar, Boss Chamber); the player picks which connected room to enter next.
   4. Turn-based battles with 1. Attack, 2. Use Item, 3. Run. Player damage is attack plus a random 0 to 2.
@@ -54,7 +54,7 @@ The exact features depend on the concept selected by the group and must be docum
   3. Compile: `javac *.java`
   4. Run: `java Main`
   5. Type a menu number and press Enter at every prompt. Letters, blank lines, and out-of-range numbers are rejected, and the menu asks again.
-  6. At the title menu choose `1. Start`, type your name, then explore with `1. Move`. Use `2. Use Item` to drink a Potion (+15 HP, max 40) or apply a Whetstone (+2 attack), and `3. View Stats` to check HP, attack, and inventory.
+  6. The title menu shows `1. Start`, `2. How to Play`, `3. About / Credits` (project and team info), and `4. Quit`. Choose `1. Start`, type your name, then explore with `1. Move`. Use `2. Use Item` to drink a Potion (+15 HP, max 40) or apply a Whetstone (+2 attack), and `3. View Stats` to check HP, attack, and inventory.
   7. In a battle choose `1. Attack`, `2. Use Item` (an empty slot costs no turn), or `3. Run` (returns you to the previous room; the monster heals fully). You cannot run from the boss.
   8. Clear at least 3 rooms to unlock the Boss Chamber, then defeat the Dungeon Lord to win. If your HP reaches 0, the game is over and your final HP is shown.
   9. After a win or loss, choose `1. Yes` to play again from scratch or `2. No` to exit. `4. Quit` in the action menu ends the current run.

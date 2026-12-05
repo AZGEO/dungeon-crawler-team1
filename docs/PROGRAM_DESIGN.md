@@ -112,7 +112,7 @@ Conventions that prevent mismatches:
 
 ## 8. Game flow
 
-1. Title menu: Start, How to Play, Quit.
+1. Title menu: Start, How to Play, About / Credits, Quit.
 2. Ask for the player name and create the Player and the rooms.
 3. Enter the current room and show its description.
 4. If the room has an uncleared monster, call Battle.fight (canRun is false only in the boss room). If the player lost, go to Game Over. If the player fled, return to the previous room.
