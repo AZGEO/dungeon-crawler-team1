@@ -163,7 +163,7 @@ Choose cases that match the features actually implemented. Do not claim a featur
 - Passed: 10 (TC-01 to TC-10)
 - Failed: 0
 - Known issues: None. `tc6-outside-battle.png` and `tc10-reset.png` are console output of the submitted code captured on 2026-12-05 outside IntelliJ; every other screenshot was taken in IntelliJ.
-- Tested by: Consencino (TC-04 to TC-10 run as a scripted console playthrough with Claude Code)
+- Tested by: Consencino (TC-04 to TC-10 run as a scripted console playthrough)
 - Test date: 2026-11-28 (TC-01 to TC-03), 2026-12-05 (TC-04 to TC-10)
 
 Attach screenshots that clearly show the test input/action and the resulting output. Include enough context to identify what is being tested.
