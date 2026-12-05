@@ -5,26 +5,10 @@
  * attack). Ang stats ay gikan sa mga parallel array sa ubos. Ang "type"
  * number kay ang index sa mga array. Wala nay menu or input diri
  *
- * Ang mga "STARTER" kay tapos na. Ang mga "TODO" may ikaw ang magbutang.
- * Ayaw jud baguhi ang pangalan at parameters sa mga method pls
- * idelete ang guide comments nani ug at e swap ang sarili nimong short comment
- * bago mag-commit.
- *
  * NOTE: Wala na ang gold (kwarta sa player na feautr). Walay GOLD array & walang getGold().
  * Ang Battle.java ang magsusulat sa battle loop.
  */
 
-// btw TODO kay simply mga method na wala pa nabuhat. 
-    // Ang "throw new UnsupportedOperationException(...)" kay ginabutang nako
-// *aron mo-error ang program kung gamiton na ang method nga wala pa nahuman.
-// * Ang error mo-ingon unsa nga method ang kulang.
-//UNSAON NI PAGHUMAN:
-// * 1. Basaha ang hint sa taas sa method
-// * 2. idelete ang throw nga linya
-// * 3. Isulat ang imong kaugalingong code
-// * 4. idelete pud ang TODO nga comment kung humana 
- // * Kung naay TODO nga nahabilin sa katapusan, dili mo-gana ang program
-// Pangitaa ang "TODO" na nabilin (Ctrl+Shift+F sa IntelliJ if mag search)
 public class Monster {
 
     //monster types

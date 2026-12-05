@@ -73,6 +73,7 @@ public class Battle {
             return WON;
         } else {
             System.out.println("You were defeated by the " + m.getName() + ".");
+            System.out.println("Final HP: " + p.getHp() + "/" + p.getMaxHp());
             return LOST;
         }
     }

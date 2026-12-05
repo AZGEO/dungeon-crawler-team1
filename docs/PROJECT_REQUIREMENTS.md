@@ -48,7 +48,16 @@ The exact features depend on the concept selected by the group and must be docum
   12. Win screen when the boss is defeated; Game Over screen when HP reaches 0.
   13. Play again, which rebuilds the player and the rooms from scratch.
   14. Every menu rejects letters, symbols, blank lines, and out-of-range numbers, and asks again.
-- **User instructions:** [To be finalized after Monster.java is merged and a full playtest is done]
+- **User instructions:**
+  1. Install a Java Development Kit (JDK 8 or newer) so `javac` and `java` work in a terminal.
+  2. Open a terminal in the project's `src` folder.
+  3. Compile: `javac *.java`
+  4. Run: `java Main`
+  5. Type a menu number and press Enter at every prompt. Letters, blank lines, and out-of-range numbers are rejected, and the menu asks again.
+  6. At the title menu choose `1. Start`, type your name, then explore with `1. Move`. Use `2. Use Item` to drink a Potion (+15 HP, max 40) or apply a Whetstone (+2 attack), and `3. View Stats` to check HP, attack, and inventory.
+  7. In a battle choose `1. Attack`, `2. Use Item` (an empty slot costs no turn), or `3. Run` (returns you to the previous room; the monster heals fully). You cannot run from the boss.
+  8. Clear at least 3 rooms to unlock the Boss Chamber, then defeat the Dungeon Lord to win. If your HP reaches 0, the game is over and your final HP is shown.
+  9. After a win or loss, choose `1. Yes` to play again from scratch or `2. No` to exit. `4. Quit` in the action menu ends the current run.
 
 ## 5. Quality expectations
 The rubric assesses:
