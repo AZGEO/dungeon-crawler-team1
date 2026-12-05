@@ -39,7 +39,7 @@ The exact features depend on the concept selected by the group and must be docum
   3. 6-room map (Entrance Hall, Armory, Crypt, Library, Cellar, Boss Chamber); the player picks which connected room to enter next.
   4. Turn-based battles with 1. Attack, 2. Use Item, 3. Run. Player damage is attack plus a random 0 to 2.
   5. Four monsters (Goblin, Skeleton, Bat, Ghoul) and the boss, the Dungeon Lord.
-  6. Running returns the player to the previous room and fully heals the monster. The boss cannot be escaped.
+  6. Running returns the player to the previous room and fully heals the monster. The boss cannot be escaped by the player.
   7. Loot after winning a fight: Potion (heals 15 HP) and Whetstone (+2 attack). The player can take or leave it, and a full bag is handled.
   8. 3-slot inventory usable in or out of battle. Picking an empty slot costs no turn.
   9. Boss Chamber stays locked until 3 rooms are cleared.
