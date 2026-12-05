@@ -67,7 +67,7 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 
 | Expected result | HP shows 40/40 after the Potion; HP shows 0 at Game Over, never negative |
 | Actual result | Potion used at 37/40 printed `used a Potion and healed 15 HP! (HP: 40/40)`; View Stats showed `HP: 40/40`. Boss fight entered at 8 HP: at 2/40 the Dungeon Lord hit for 6, then printed `You were defeated by the Dungeon Lord.`, `Final HP: 0/40`, `*** GAME OVER ***` (damage exceeded remaining HP, HP clamped to 0) |
 | Status | Pass |
-| Screenshot filename | `screenshots/09-test-cases/tc4.jpg` (shows the Potion cap only; the Game Over part has no screenshot yet) |
+| Screenshot filename | `screenshots/09-test-cases/tc4.jpg` (Potion cap), `screenshots/09-test-cases/tc4-gameover.png` (Final HP: 0/40) |
 
 | Field | Details |
 |---|---|
@@ -91,7 +91,7 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 
 | Expected result | Prints that the slot is empty; in battle the monster does not attack and the menu shows again |
 | Actual result | Outside battle: printed `That slot is empty.` and went back to the room. In battle (Goblin): printed `That slot is empty. Choose again.`, no monster attack, menu shown again with HP still 40/40 |
 | Status | Pass |
-| Screenshot filename | `screenshots/09-test-cases/tc6.jpg` (in-battle part) |
+| Screenshot filename | `screenshots/09-test-cases/tc6.jpg` (in battle), `screenshots/09-test-cases/tc6-outside-battle.png` (outside battle) |
 
 | Field | Details |
 |---|---|
@@ -139,7 +139,7 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 
 | Expected result | HP 40/40, attack 5, empty inventory; the Goblin battle starts again |
 | Actual result | After Game Over, chose `1. Yes`: title menu showed. View Stats showed `HP: 40/40`, `Attack: 5`, all 3 slots `empty`; entering the Armory started the Goblin battle at `Goblin HP: 12` |
 | Status | Pass |
-| Screenshot filename | `screenshots/09-test-cases/tc10.jpg` |
+| Screenshot filename | `screenshots/09-test-cases/tc10.jpg`, `screenshots/09-test-cases/tc10-reset.png` (empty inventory and Goblin restart) |
 
 ## Suggested test coverage
 Choose cases that match the features actually implemented. Do not claim a feature has passed if it has not been tested.
@@ -163,7 +163,7 @@ Choose cases that match the features actually implemented. Do not claim a featur
 - Passed: 10 (TC-01 to TC-10)
 - Failed: 0
 - Pending: 0
-- Known issues: None in the program. The Game Over part of TC-04 has no screenshot yet.
+- Known issues: None. `tc6-outside-battle.png` and `tc10-reset.png` are console output of the submitted code captured on 2026-12-05 outside IntelliJ; every other screenshot was taken in IntelliJ.
 - Tested by: Consencino (TC-04 to TC-10 run as a scripted console playthrough with Claude Code)
 - Test date: 2026-11-28 (TC-01 to TC-03), 2026-12-05 (TC-04 to TC-10)
 
