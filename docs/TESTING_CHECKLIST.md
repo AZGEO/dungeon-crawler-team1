@@ -19,7 +19,7 @@ Test the completed Java program before submission. The instructor's instructions
 
 Create one entry for each meaningful test.
 
-Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. Any case that needs a battle stays **Pending** until Monster.java is finished: on 2026-11-28, entering any monster room crashed with `UnsupportedOperationException` at `Monster.isAlive`. The cases marked Pass were run in the console on 2026-11-28 by piping the inputs into `java Main`. Screenshots still need to be captured.
+Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 were run in the console on 2026-11-28 by piping the inputs into `java Main`. TC-04 to TC-10 were run on 2026-12-05, after Monster.java was finished, in one full playthrough driven by a script that read the game's output and answered each menu (battle damage is random, so fixed piped input cannot be used). Screenshots still need to be captured.
 
 | Field | Details |
 |---|---|
@@ -65,8 +65,8 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. Any case that n
 | Preconditions | Player holds a Potion; Monster.java finished |
 | Test input / action | Use a Potion at 35/40 HP; then lose a battle |
 | Expected result | HP shows 40/40 after the Potion; HP shows 0 at Game Over, never negative |
-| Actual result | Not run yet |
-| Status | Pending |
+| Actual result | Potion used at 37/40 printed `used a Potion and healed 15 HP! (HP: 40/40)`; View Stats showed `HP: 40/40`. Boss fight entered at 8 HP: at 2/40 the Dungeon Lord hit for 6, then printed `You were defeated by the Dungeon Lord.`, `Final HP: 0/40`, `*** GAME OVER ***` (damage exceeded remaining HP, HP clamped to 0) |
+| Status | Pass |
 | Screenshot filename | `08-test-tc04.png` (to capture) |
 
 | Field | Details |
@@ -77,8 +77,8 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. Any case that n
 | Preconditions | 3 items already held; Monster.java finished |
 | Test input / action | Clear a fourth room and choose `1. Take it` |
 | Expected result | Prints `Your bag is full, so you leave the ... behind.`; inventory unchanged |
-| Actual result | Not run yet |
-| Status | Pending |
+| Actual result | Holding Potion, Potion, Whetstone, cleared the Cellar and chose `1`: printed `Your bag is full, so you leave the Potion behind.`; View Stats still showed `1. Potion`, `2. Potion`, `3. Whetstone` |
+| Status | Pass |
 | Screenshot filename | `09-test-tc05.png` (to capture) |
 
 | Field | Details |
@@ -89,8 +89,8 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. Any case that n
 | Preconditions | Inventory empty |
 | Test input / action | Outside battle: action menu `2`, slot `1`. In battle: `2`, slot `1` |
 | Expected result | Prints that the slot is empty; in battle the monster does not attack and the menu shows again |
-| Actual result | Outside battle: printed `That slot is empty.` and went back to the room. In battle: not run yet |
-| Status | Pending (outside-battle part passed 2026-11-28) |
+| Actual result | Outside battle: printed `That slot is empty.` and went back to the room. In battle (Goblin): printed `That slot is empty. Choose again.`, no monster attack, menu shown again with HP still 40/40 |
+| Status | Pass |
 | Screenshot filename | `10-test-tc06.png` (to capture) |
 
 | Field | Details |
@@ -101,8 +101,8 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. Any case that n
 | Preconditions | Player in Library or Cellar with fewer than 3 rooms cleared; Monster.java finished |
 | Test input / action | Move, then choose Boss Chamber |
 | Expected result | Prints `Boss Chamber is locked. Clear at least 3 rooms first.`; player stays in the same room |
-| Actual result | Not run yet |
-| Status | Pending |
+| Actual result | From the Library with 2 rooms cleared, printed `Boss Chamber is locked. Clear at least 3 rooms first.`; the action menu showed again in the Library with no battle |
+| Status | Pass |
 | Screenshot filename | `11-test-tc07.png` (to capture) |
 
 | Field | Details |
@@ -113,8 +113,8 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. Any case that n
 | Preconditions | Armory cleared; Monster.java finished |
 | Test input / action | Leave the Armory, then move back into it |
 | Expected result | Room description and action menu show; no battle |
-| Actual result | Not run yet |
-| Status | Pending |
+| Actual result | Moved Library → Armory after clearing it: `--- Armory ---` and the action menu showed; no battle started |
+| Status | Pass |
 | Screenshot filename | `12-test-tc08.png` (to capture) |
 
 | Field | Details |
@@ -125,8 +125,8 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. Any case that n
 | Preconditions | In a battle outside the boss room; Monster.java finished |
 | Test input / action | Attack once, choose `3. Run`, then re-enter the same room |
 | Expected result | Player returns to the previous room; on re-entry the battle restarts with the monster at full HP |
-| Actual result | Not run yet |
-| Status | Pending |
+| Actual result | Hit the Goblin down to 7 HP, chose `3`: printed `You run back the way you came.` and returned to the Entrance Hall. On re-entry, `A Goblin appears!` with `Goblin HP: 12` |
+| Status | Pass |
 | Screenshot filename | `13-test-tc09.png` (to capture) |
 
 | Field | Details |
@@ -137,8 +137,8 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. Any case that n
 | Preconditions | A game ended after clearing at least one room; Monster.java finished |
 | Test input / action | Choose `1. Yes` at Play again?, Start, View Stats, then enter the Armory |
 | Expected result | HP 40/40, attack 5, empty inventory; the Goblin battle starts again |
-| Actual result | Not run yet (Play again → title menu worked on 2026-11-28, but the reset can't be checked without a battle) |
-| Status | Pending |
+| Actual result | After Game Over, chose `1. Yes`: title menu showed. View Stats showed `HP: 40/40`, `Attack: 5`, all 3 slots `empty`; entering the Armory started the Goblin battle at `Goblin HP: 12` |
+| Status | Pass |
 | Screenshot filename | `14-test-tc10.png` (to capture) |
 
 ## Suggested test coverage
@@ -160,11 +160,11 @@ Choose cases that match the features actually implemented. Do not claim a featur
 
 ## Test summary
 - Total test cases: 10
-- Passed: 3 (TC-01, TC-02, TC-03)
+- Passed: 10 (TC-01 to TC-10)
 - Failed: 0
-- Pending: 7 (TC-04 to TC-10, waiting on Monster.java)
-- Known issues: Every battle crashes until Monster.java's getHp, getAttack, takeDamage, isAlive, and resetHp are finished.
-- Tested by: [Names]
-- Test date: [Date]
+- Pending: 0
+- Known issues: None. Screenshots for every case still need to be captured.
+- Tested by: Consencino (TC-04 to TC-10 run as a scripted console playthrough with Claude Code)
+- Test date: 2026-11-28 (TC-01 to TC-03), 2026-12-05 (TC-04 to TC-10)
 
 Attach screenshots that clearly show the test input/action and the resulting output. Include enough context to identify what is being tested.

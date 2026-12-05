@@ -19,8 +19,8 @@ The rubric evaluates whether all members contribute actively, collaborate effect
 | Player.java | Labra | Complete |
 | Room.java | Lopez | Complete |
 | World.java | Lopez | Complete |
-| Monster.java | Mamalias | **Pending teammate completion**: getHp, getAttack, takeDamage, isAlive, resetHp still throw TODO errors |
-| Battle.java | Consencino | Complete; checked against a stand-in Monster, needs a full playtest after Monster is done |
+| Monster.java | Mamalias | Complete |
+| Battle.java | Consencino | Complete; full playtest passed 2026-12-05 (TC-04 to TC-10) |
 | Main.java | Consencino | Complete |
 | InputHelper.java | Consencino | Complete |
 
@@ -39,7 +39,8 @@ Members are credited by file owner. Several files were uploaded to GitHub by one
 | 2026-11-28 | Consencino | Matched Main's battle result codes to Section 7 | src/Main.java (f0339ad) | Complete |
 | 2026-11-28 | Cynthric Lopez | Built all 6 rooms, countCleared, chooseExit with boss lock | src/Room.java, src/World.java (bd21bdb) | Complete |
 | 2026-11-28 | Consencino | Implemented Battle.fight (attack, use item, run, boss no-run) | src/Battle.java (54ef0ac) | Complete |
-| - | Merry Claire Mamalias | Monster getters, takeDamage, isAlive, resetHp | src/Monster.java | **In progress** |
+| 2026-11-30 | Merry Claire Mamalias | Monster getters, takeDamage, heal, isAlive, isDefeated, resetHp, displayInfo, attackPlayer | src/Monster.java (9912f19) | Complete |
+| 2026-12-05 | Consencino | Full playtest TC-04 to TC-10; Battle prints final HP on defeat; removed Monster TODO guide comments | src/Battle.java, src/Monster.java, docs/TESTING_CHECKLIST.md | Complete |
 
 ## Meeting and decision notes
 
