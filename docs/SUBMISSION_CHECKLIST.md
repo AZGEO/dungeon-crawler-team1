@@ -20,7 +20,7 @@ The assignment notes request a project folder, Java folder, multiple files compr
 - [x] Test screenshots are combined into one PDF, or included in the ZIP folder.
 - [x] Step-by-step screenshots are arranged in logical order.
 - [x] Instructions explain how to open and use the program.
-- [ ] Screenshots match the final submitted version. *(Not yet: 03-program-start.png shows the old Main.java, and tc8.jpg has a comment typed into the console. Both will be retaken.)*
+- [x] Screenshots match the final submitted version.
 
 ## Team
 - [x] Every member has contributed.
