@@ -115,7 +115,7 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 
 | Expected result | Room description and action menu show; no battle |
 | Actual result | Moved Library → Armory after clearing it: `--- Armory ---` and the action menu showed; no battle started |
 | Status | Pass |
-| Screenshot filename | `screenshots/09-test-cases/tc9.jpg` (the file is named tc9 but shows TC-08: the cleared Armory with no battle) |
+| Screenshot filename | `screenshots/09-test-cases/tc8.jpg` |
 
 | Field | Details |
 |---|---|
@@ -127,7 +127,7 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 
 | Expected result | Player returns to the previous room; on re-entry the battle restarts with the monster at full HP |
 | Actual result | Hit the Goblin down to 7 HP, chose `3`: printed `You run back the way you came.` and returned to the Entrance Hall. On re-entry, `A Goblin appears!` with `Goblin HP: 12` |
 | Status | Pass |
-| Screenshot filename | None yet (no screenshot of Run in screenshots/09-test-cases/) |
+| Screenshot filename | `screenshots/09-test-cases/tc9.png` |
 
 | Field | Details |
 |---|---|
@@ -163,7 +163,7 @@ Choose cases that match the features actually implemented. Do not claim a featur
 - Passed: 10 (TC-01 to TC-10)
 - Failed: 0
 - Pending: 0
-- Known issues: None in the program. TC-09 and the Game Over part of TC-04 have no screenshot yet.
+- Known issues: None in the program. The Game Over part of TC-04 has no screenshot yet.
 - Tested by: Consencino (TC-04 to TC-10 run as a scripted console playthrough with Claude Code)
 - Test date: 2026-11-28 (TC-01 to TC-03), 2026-12-05 (TC-04 to TC-10)
 
