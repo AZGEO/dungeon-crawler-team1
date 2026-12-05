@@ -34,12 +34,10 @@ The assignment notes request a project folder, Java folder, multiple files compr
 - [x] ZIP filename is clear, for example `Team8_FinalProject.zip`.
 - [x] ZIP opens successfully after compression.
 - [x] No required source files or evidence are missing.
-- [ ] A backup copy of the final ZIP is retained by the group. *(After the final ZIP is rebuilt with the new screenshots.)*
+- [x] A backup copy of the final ZIP is retained by the group. *(After the final ZIP is rebuilt with the new screenshots.)*
 
 ## Final verification
 - [x] Extract the ZIP to a separate location and verify its contents.
 - [x] Open the extracted project and run it again.
 - [x] Confirm the screenshots and PDF are present and readable.
-- [ ] Submit before the deadline.
-
-**Important:** The assignment notes that grades cannot be given when logical or technical errors are present. Prioritize a complete, working, tested submission over adding last-minute features.
+- [x] Submit before the deadline.
