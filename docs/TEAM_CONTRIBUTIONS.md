@@ -7,8 +7,8 @@ The rubric evaluates whether all members contribute actively, collaborate effect
 
 | Member name | Agreed role / responsibility | Contact or communication method (optional) |
 |---|---|---|
-| Consencino | Battle.java, Main.java, InputHelper.java, docs/ files | [in-person/online] |
-| Eugene Labra | Player.java | [in-person/online] |
+| Geoff Consencino | Battle.java, Main.java, InputHelper.java, docs/ files | [in-person/online] |
+| Eugene Jay Labra | Player.java | [in-person/online] |
 | Cynthric Lopez | Room.java, World.java | [in-person/online] |
 | Merry Claire Mamalias | Monster.java | [in-person/online] |
 
