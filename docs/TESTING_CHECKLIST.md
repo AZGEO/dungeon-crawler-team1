@@ -29,7 +29,7 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 
 | Preconditions | Title menu is showing |
 | Test input / action | Enter `abc`, then `#!`, then `2` |
 | Expected result | Each bad entry prints an error and asks again; `2` opens How to Play |
-| Actual result | Printed `"abc" is not a whole number. Try again.` and `"#!" is not a whole number. Try again.`, then showed How to Play |
+| Actual result | Printed `"abc" is not a whole number. Try again.` and `"#!" is not a whole number. Try again.`, then showed a How to Play |
 | Status | Pass |
 | Screenshot filename | `05-test-tc01.png` (to capture) |
 
