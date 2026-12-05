@@ -34,7 +34,7 @@ The assignment notes request a project folder, Java folder, multiple files compr
 - [x] ZIP filename is clear, for example `Team8_FinalProject.zip`.
 - [x] ZIP opens successfully after compression.
 - [x] No required source files or evidence are missing.
-- [x] A backup copy of the final ZIP is retained by the group. *(After the final ZIP is rebuilt with the new screenshots.)*
+- [x] A backup copy of the final ZIP is retained by the group.
 
 ## Final verification
 - [x] Extract the ZIP to a separate location and verify its contents.
