@@ -19,7 +19,7 @@ Test the completed Java program before submission. The instructor's instructions
 
 Create one entry for each meaningful test.
 
-Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 were run in the console on 2026-11-28 by piping the inputs into `java Main`. TC-04 to TC-10 were run on 2026-12-05, after Monster.java was finished, in one full playthrough driven by a script that read the game's output and answered each menu (battle damage is random, so fixed piped input cannot be used). Screenshots still need to be captured.
+Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 were run in the console on 2026-11-28 by piping the inputs into `java Main`. TC-04 to TC-10 were run on 2026-12-05, after Monster.java was finished, in one full playthrough driven by a script that read the game's output and answered each menu (battle damage is random, so fixed piped input cannot be used). Test-case screenshots are in `screenshots/09-test-cases/` and combined in `screenshots/Team1_TestCases.pdf`.
 
 | Field | Details |
 |---|---|
@@ -31,7 +31,7 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 
 | Expected result | Each bad entry prints an error and asks again; `2` opens How to Play |
 | Actual result | Printed `"abc" is not a whole number. Try again.` and `"#!" is not a whole number. Try again.`, then showed a How to Play |
 | Status | Pass |
-| Screenshot filename | `05-test-tc01.png` (to capture) |
+| Screenshot filename | `screenshots/09-test-cases/tc 1-2.jpg` (shared with TC-02) |
 
 | Field | Details |
 |---|---|
@@ -43,7 +43,7 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 
 | Expected result | Blank asks for a number; 9 and 0 ask for 1 to 4; `1` starts the game |
 | Actual result | Printed `Please type a number.`, then `Please choose a number from 1 to 4.` twice, then asked for the name (re-run 2026-12-05 after About / Credits was added to the title menu) |
 | Status | Pass |
-| Screenshot filename | `06-test-tc02.png` (to capture) |
+| Screenshot filename | `screenshots/09-test-cases/tc 1-2.jpg` (shared with TC-01) |
 
 | Field | Details |
 |---|---|
@@ -55,7 +55,7 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 
 | Expected result | The name prompt waits for input; blank is rejected; `Hero` is accepted |
 | Actual result | Printed `Please type something.`, then `Welcome, Hero.` |
 | Status | Pass |
-| Screenshot filename | `07-test-tc03.png` (to capture) |
+| Screenshot filename | `screenshots/09-test-cases/tc3.jpg` |
 
 | Field | Details |
 |---|---|
@@ -67,7 +67,7 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 
 | Expected result | HP shows 40/40 after the Potion; HP shows 0 at Game Over, never negative |
 | Actual result | Potion used at 37/40 printed `used a Potion and healed 15 HP! (HP: 40/40)`; View Stats showed `HP: 40/40`. Boss fight entered at 8 HP: at 2/40 the Dungeon Lord hit for 6, then printed `You were defeated by the Dungeon Lord.`, `Final HP: 0/40`, `*** GAME OVER ***` (damage exceeded remaining HP, HP clamped to 0) |
 | Status | Pass |
-| Screenshot filename | `08-test-tc04.png` (to capture) |
+| Screenshot filename | `screenshots/09-test-cases/tc4.jpg` (shows the Potion cap only; the Game Over part has no screenshot yet) |
 
 | Field | Details |
 |---|---|
@@ -79,7 +79,7 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 
 | Expected result | Prints `Your bag is full, so you leave the ... behind.`; inventory unchanged |
 | Actual result | Holding Potion, Potion, Whetstone, cleared the Cellar and chose `1`: printed `Your bag is full, so you leave the Potion behind.`; View Stats still showed `1. Potion`, `2. Potion`, `3. Whetstone` |
 | Status | Pass |
-| Screenshot filename | `09-test-tc05.png` (to capture) |
+| Screenshot filename | `screenshots/09-test-cases/tc5.jpg` |
 
 | Field | Details |
 |---|---|
@@ -91,7 +91,7 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 
 | Expected result | Prints that the slot is empty; in battle the monster does not attack and the menu shows again |
 | Actual result | Outside battle: printed `That slot is empty.` and went back to the room. In battle (Goblin): printed `That slot is empty. Choose again.`, no monster attack, menu shown again with HP still 40/40 |
 | Status | Pass |
-| Screenshot filename | `10-test-tc06.png` (to capture) |
+| Screenshot filename | `screenshots/09-test-cases/tc6.jpg` (in-battle part) |
 
 | Field | Details |
 |---|---|
@@ -103,7 +103,7 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 
 | Expected result | Prints `Boss Chamber is locked. Clear at least 3 rooms first.`; player stays in the same room |
 | Actual result | From the Library with 2 rooms cleared, printed `Boss Chamber is locked. Clear at least 3 rooms first.`; the action menu showed again in the Library with no battle |
 | Status | Pass |
-| Screenshot filename | `11-test-tc07.png` (to capture) |
+| Screenshot filename | `screenshots/09-test-cases/tc7.jpg` |
 
 | Field | Details |
 |---|---|
@@ -115,7 +115,7 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 
 | Expected result | Room description and action menu show; no battle |
 | Actual result | Moved Library → Armory after clearing it: `--- Armory ---` and the action menu showed; no battle started |
 | Status | Pass |
-| Screenshot filename | `12-test-tc08.png` (to capture) |
+| Screenshot filename | `screenshots/09-test-cases/tc9.jpg` (the file is named tc9 but shows TC-08: the cleared Armory with no battle) |
 
 | Field | Details |
 |---|---|
@@ -127,7 +127,7 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 
 | Expected result | Player returns to the previous room; on re-entry the battle restarts with the monster at full HP |
 | Actual result | Hit the Goblin down to 7 HP, chose `3`: printed `You run back the way you came.` and returned to the Entrance Hall. On re-entry, `A Goblin appears!` with `Goblin HP: 12` |
 | Status | Pass |
-| Screenshot filename | `13-test-tc09.png` (to capture) |
+| Screenshot filename | None yet (no screenshot of Run in screenshots/09-test-cases/) |
 
 | Field | Details |
 |---|---|
@@ -139,7 +139,7 @@ Cases TC-01 to TC-10 come from docs/PROGRAM_DESIGN.md Section 9. TC-01 to TC-03 
 | Expected result | HP 40/40, attack 5, empty inventory; the Goblin battle starts again |
 | Actual result | After Game Over, chose `1. Yes`: title menu showed. View Stats showed `HP: 40/40`, `Attack: 5`, all 3 slots `empty`; entering the Armory started the Goblin battle at `Goblin HP: 12` |
 | Status | Pass |
-| Screenshot filename | `14-test-tc10.png` (to capture) |
+| Screenshot filename | `screenshots/09-test-cases/tc10.jpg` |
 
 ## Suggested test coverage
 Choose cases that match the features actually implemented. Do not claim a feature has passed if it has not been tested.
@@ -163,7 +163,7 @@ Choose cases that match the features actually implemented. Do not claim a featur
 - Passed: 10 (TC-01 to TC-10)
 - Failed: 0
 - Pending: 0
-- Known issues: None. Screenshots for every case still need to be captured.
+- Known issues: None in the program. TC-09 and the Game Over part of TC-04 have no screenshot yet.
 - Tested by: Consencino (TC-04 to TC-10 run as a scripted console playthrough with Claude Code)
 - Test date: 2026-11-28 (TC-01 to TC-03), 2026-12-05 (TC-04 to TC-10)
 
