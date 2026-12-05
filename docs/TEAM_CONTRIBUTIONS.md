@@ -51,11 +51,11 @@ Members are credited by file owner. Several files were uploaded to GitHub by one
 | 2026-12-05 | Geoff Consencino, Eugene Jay Labra, Cynthric Lopez, Merry Claire Mamalias | Final integration and testing | Merge Monster.java, run TC-01 to TC-10, add About / Credits, collect screenshots and PDFs, package the ZIP |
 
 ## Collaboration checklist
-- [ ] Responsibilities are discussed and understood by all members.
-- [ ] Work is distributed fairly and recorded accurately.
-- [ ] Members share progress and raise blockers early.
-- [ ] Code changes are reviewed or tested by another member where practical.
-- [ ] The team agrees on the final project version.
-- [ ] Every member understands the submitted program well enough to explain their contribution.
+- [x] Responsibilities are discussed and understood by all members.
+- [x] Work is distributed fairly and recorded accurately.
+- [x] Members share progress and raise blockers early.
+- [x] Code changes are reviewed or tested by another member where practical.
+- [x] The team agrees on the final project version.
+- [x] Every member understands the submitted program well enough to explain their contribution.
 
 Record actual contributions.

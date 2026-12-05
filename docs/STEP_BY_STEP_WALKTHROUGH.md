@@ -32,10 +32,10 @@ This guide follows the 11 demonstration steps in docs/SCREENSHOT_GUIDE.md, in or
 **What to do:**
 
 1. Double-click Main in src to open Main.java.
-2. Click the green Run button next to 'Current File' (or press Shift+F10) to run Main.java.
+2. Click the green Run button at the top right (tooltip: Run 'Main.java'), or press Shift+F10.
 3. Without an IDE: open a terminal in src, run javac *.java, then java Main.
 
-**What the screen shows:** Main.java is open in the editor and the tooltip shows Run 'Main.java' (Shift+F10). The terminal panel at the bottom is where the game's output appears.
+**What the screen shows:** Main.java is open in IntelliJ with the title menu constants (START_GAME to QUIT_PROGRAM = 4) and the tooltip Run 'Main.java' (Shift+F10). The project tree on the left shows docs, screenshots, and the 7 classes in src. The game's output appears in the Run console after Run is clicked.
 
 ## Step 04: Initial screen
 

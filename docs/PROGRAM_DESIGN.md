@@ -1,6 +1,6 @@
 # Final Programming Design: Dungeon Crawler
 
-Status: Numbers (HP, damage) are placeholders to tune during testing. If ever mugamit ug AI for assistance, attach this file as reference and context to the code/flow sa program
+Status: Final. Numbers (HP, damage) were tuned and confirmed during testing on 2026-12-05. If ever mugamit ug AI for assistance, attach this file as reference and context to the code/flow sa program
 
 Change log:
 - Nov 5, 2026: Gold feature removed (it had no gameplay use). Removed: Player gold stat, addGold, getGold, Monster gold reward, GOLD array, gold in View Stats. Confirm the whole group agreed before coding.
@@ -48,13 +48,13 @@ The type number is the index in the monster arrays, and it is what you pass to M
 
 All files go in one folder (src) with no package statements. Each member edits only their own files, which avoids Git conflicts.
 
-//PARTS: Diri atoa mga parts na e code. Wala pa final na work split 
+//PARTS: Diri atoa mga parts na e code. Final na ang work split.
 | Part | Files (storage sa mga class) | Contents | Owner |
 |---|---|---|---|
 | 1 | Player.java | Stats, inventory array, using items | Eugene Jay Labra |
 | 2 | Room.java, World.java | Room data, map, exit menu, unlock check | Cynthric Lopez |
-| 3 | Monster.java, Battle.java | Monster stats arrays, battle loop | Merry Claire Mamalias (Monster.java) & Geoffrey Consencino (Battle.java) |
-| 4 | Main.java, InputHelper.java | Title menu, main loop, validated input, play again | Geoffrey Consencino |
+| 3 | Monster.java, Battle.java | Monster stats arrays, battle loop | Merry Claire Mamalias (Monster.java) & Geoff Consencino (Battle.java) |
+| 4 | Main.java, InputHelper.java | Title menu, main loop, validated input, play again | Geoff Consencino |
 
 Every member also writes test cases for their own part and must be able to explain the whole game.
 
