@@ -16,7 +16,8 @@ public class Main {
 
     private static final int START_GAME = 1;
     private static final int HOW_TO_PLAY = 2;
-    private static final int QUIT_PROGRAM = 3;
+    private static final int ABOUT_CREDITS = 3;
+    private static final int QUIT_PROGRAM = 4;
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
@@ -33,6 +34,10 @@ public class Main {
                 showHowToPlay();
                 continue;
             }
+            if (menu == ABOUT_CREDITS) {
+                showCredits();
+                continue;
+            }
 
             int res = playGame(sc);
             showResult(res);
@@ -45,8 +50,9 @@ public class Main {
         System.out.println("=== DUNGEON CRAWLER ===");
         System.out.println("1. Start");
         System.out.println("2. How to Play");
-        System.out.println("3. Quit");
-        return InputHelper.readInt(sc, 1, 3);
+        System.out.println("3. About / Credits");
+        System.out.println("4. Quit");
+        return InputHelper.readInt(sc, 1, 4);
     }
 // insturctions for the player before the game
     private static void showHowToPlay() {
@@ -58,6 +64,20 @@ public class Main {
         System.out.println("- The boss room is locked until 3 rooms are cleared.");
         System.out.println("- You cannot run away from the boss.");
         System.out.println("- If your HP reaches 0, the game is over.");
+    }
+// about the game ug kinsa ang naghimo
+    private static void showCredits() {
+        System.out.println();
+        System.out.println("ABOUT / CREDITS");
+        System.out.println("Dungeon Crawler is a console turn-based dungeon game.");
+        System.out.println("IC-111 Programming Paradigms Final Project");
+        System.out.println("Submitted to Professor Hermoso Tupas Jr.");
+        System.out.println();
+        System.out.println("Team 1:");
+        System.out.println("- Geoff Consencino: Battle.java, Main.java, InputHelper.java, docs");
+        System.out.println("- Eugene Jay Labra: Player.java");
+        System.out.println("- Cynthric Lopez: Room.java, World.java");
+        System.out.println("- Merry Claire Mamalias: Monster.java");
     }
  // if pildi or daog siya
     private static void showResult(int result) {
